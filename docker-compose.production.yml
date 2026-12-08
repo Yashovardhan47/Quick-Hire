@@ -31,7 +31,7 @@ services:
     networks: [private]
 
   clamav:
-    image: clamav/clamav:1.5.4
+    image: clamav/clamav:1.5.5
     restart: unless-stopped
     volumes:
       - quickhire_clamav:/var/lib/clamav
